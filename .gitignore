@@ -1,0 +1,16 @@
+# ignore everything by default, then allow specific file types back in
+*
+!*/
+
+# repo essentials
+!/LICENSE
+!/.gitignore
+
+# xschem symbols/schematics and GDS layouts, anywhere
+!*.sym
+!*.sch
+!*.gds
+
+# comparison plots under cace/
+!cace/**/*.png
+!cace/**/*.svg
